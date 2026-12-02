@@ -1,6 +1,16 @@
 {
   "owner": "octoguide",
   "repo": "bot",
-  "version": "",
-  "url": "https://github.com/octoguide/bot"
+  "version": "0.33.4",
+  "commit_sha": "57a4b52f285ecbca1504f8449feb03a7674df975",
+  "url": "https://github.com/octoguide/bot",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/octoguide/bot/0.33.4/sha256-cc6ee962203f3ec3d683c4ae5d24d7b0c62852f4165670b12c86dd901ead090a.tar.gz",
+    "sha256": "cc6ee962203f3ec3d683c4ae5d24d7b0c62852f4165670b12c86dd901ead090a",
+    "size_bytes": 788475
+  }
 }
