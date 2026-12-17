@@ -1,0 +1,11 @@
+{
+	"$schema": "./node_modules/knip/schema.json",
+	"treatConfigHintsAsErrors": true,
+	"ignoreExportsUsedInFile": { "interface": true, "type": true },
+	"workspaces": {
+		".": {
+			"entry": ["src/action/index.ts", "src/cli.ts", "src/**/*.test.*"]
+		},
+		"site": {}
+	}
+}
